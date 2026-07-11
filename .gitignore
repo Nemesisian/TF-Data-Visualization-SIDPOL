@@ -1,0 +1,13 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log
+"@ | Set-Content -Encoding UTF8 .gitignoresidpol_analitico_final.csv
+*.csv
+!outputs/*.csv
