@@ -1,6 +1,6 @@
 # Perfiles territoriales SIDPOL - PCA y t-SNE
 
-Aplicacion local en Streamlit para explorar perfiles territoriales distritales usando PCA y t-SNE. Esta app complementa el dashboard principal de Tableau y no lo modifica ni lo reemplaza.
+Aplicación local unificada en Streamlit para explorar la incidencia delictiva, la brecha operativa policial y los perfiles territoriales distritales mediante PCA y t-SNE.
 
 ## Requisitos
 
@@ -67,8 +67,9 @@ http://localhost:8501
 ## Notas de uso
 
 - La aplicacion carga el dataset local `sidpol_analitico_final.csv`.
-- Los resultados de PCA y t-SNE se recalculan segun los filtros seleccionados en la interfaz.
-- Los archivos exportados se guardan en la carpeta `outputs/`.
+- El dashboard general reproduce los indicadores y visualizaciones principales del libro de Tableau.
+- Los resultados de PCA y t-SNE se recalculan según los filtros seleccionados en la interfaz.
+- Los resultados se exportan únicamente mediante los botones de descarga; navegar por la aplicación no modifica `outputs/`.
 - Para cerrar la aplicacion, volver a CMD y presionar `Ctrl + C`.
 
 ## Problemas frecuentes
